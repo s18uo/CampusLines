@@ -1,0 +1,45 @@
+﻿@model CampusLines.Models.Driver
+@{
+    ViewData["Title"] = "StudentRoute";
+    Layout = "_StudentLayout";
+}
+
+<main class="container">
+
+    @if (Model != null)
+    {
+
+        <section class="route-section">
+            <h2>Route Details</h2>
+            <div class="route-card">
+                <p><strong>Driver:</strong> @Model.User.UserName</p>
+                <p><strong>Car Type:</strong> @Model.CarType</p>
+                <p><strong>Car Number:</strong> @Model.CarNumber</p>
+                <p><strong>Area:</strong> @Model.Area</p>
+                <p><strong>Seats:</strong> @Model.RemainingSeats / @Model.MaxCapacity</p>
+
+                @if (Model.RemainingSeats > 0 && Model.Students.All(s => s.UserId != User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier).Value))
+                {
+                    <form asp-action="Subscribe" method="post">
+                        <input type="hidden" name="driverId" value="@Model.ID" />
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                }
+                else
+                {
+                    <form asp-action="Unsubscribe" method="post">
+                        <button type="submit" class="btn danger">Cancel Subscription</button>
+                    </form>
+                }
+            </div>
+        </section>
+    }
+    else
+    {
+        <section class="route-section">
+            <h2>You are not subscribed to any route yet.</h2>
+            <button class="btn" onclick="window.location.href='@Url.Action("StudentHome", "Student")'">Browse Routes</button>
+        </section>
+    }
+
+</main>

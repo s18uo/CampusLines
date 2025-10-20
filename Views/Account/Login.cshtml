@@ -1,0 +1,64 @@
+﻿@model CampusLines.Models.LoginViewModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = "_RegisterLayout";
+}
+
+<div class="login-page">
+    <div class="login-container">
+        <h2>CampusLines Login</h2>
+
+        <form asp-action="Login" method="post">
+            <div asp-validation-summary="All" class="text-danger" style="margin-bottom:15px;"></div>
+
+
+            <input asp-for="Email" type="email" placeholder="Email" required />
+            <span asp-validation-for="Email" class="text-danger"></span>
+
+            <input asp-for="Password" type="password" placeholder="Password" required />
+            <span asp-validation-for="Password" class="text-danger"></span>
+
+            <button type="submit" class="btn-login">Login</button>
+        </form>
+
+        <button type="button" id="newUserBtn" class="btn-newuser">New User ⯆</button>
+
+        <div class="register-options" id="registerOptions">
+            <p>Select account type:</p>
+            <div class="option-buttons">
+                <button class="option-btn student"
+                        onclick="window.location.href='@Url.Action("AddEditStudent", "Student")'">
+                    Student
+                </button>
+                <button class="option-btn driver"
+                        onclick="window.location.href='@Url.Action("AddDriver", "Driver")'">
+                    Driver
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const newUserBtn = document.getElementById('newUserBtn');
+        const registerOptions = document.getElementById('registerOptions');
+        const studentBtn = document.getElementById('studentBtn');
+        const driverBtn = document.getElementById('driverBtn');
+
+        newUserBtn.addEventListener('click', () => {
+            registerOptions.classList.toggle('active');
+        });
+
+        studentBtn.addEventListener('click', () => {
+            window.location.href = '@Url.Action("AddEditStudent", "Student")';
+        });
+
+        driverBtn.addEventListener('click', () => {
+            window.location.href = '@Url.Action("AddEditDriver", "Driver")';
+        });
+    </script>
+}
+
+
+

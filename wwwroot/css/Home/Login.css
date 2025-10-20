@@ -1,0 +1,164 @@
+﻿/* ===== LOGIN PAGE SCOPE ===== */
+.login-page {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+    /* كل عناصر الصفحة */
+    .login-page * {
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* ===== Container ===== */
+    .login-page .login-container {
+        background-color: #ffffff;
+        padding: 40px 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        width: 340px;
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+
+        .login-page .login-container:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+        }
+
+        .login-page .login-container h2 {
+            color: #1abc9c;
+            margin-bottom: 25px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+    /* ===== Input Fields ===== */
+    .login-page input[type="email"],
+    .login-page input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        outline: none;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .login-page input:focus {
+        border-color: #1abc9c;
+        box-shadow: 0 0 3px rgba(26, 188, 156, 0.3);
+    }
+
+    /* ===== Login Button ===== */
+    .login-page .btn-login {
+        width: 100%;
+        padding: 12px;
+        background-color: #1abc9c;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+        .login-page .btn-login:hover {
+            background-color: #159d82;
+        }
+
+    /* ===== New User Button ===== */
+    .login-page .btn-newuser {
+        width: 100%;
+        padding: 10px;
+        margin-top: 15px;
+        background-color: #f0f0f0;
+        color: #1abc9c;
+        border: 1px solid #1abc9c;
+        border-radius: 8px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+        .login-page .btn-newuser:hover {
+            background-color: #1abc9c;
+            color: #fff;
+        }
+
+    /* ===== Register Options ===== */
+    .login-page .register-options {
+        display: none;
+        margin-top: 15px;
+        text-align: center;
+        animation: fadeIn 0.3s ease forwards;
+    }
+
+        .login-page .register-options.active {
+            display: block;
+        }
+
+    .login-page .option-buttons {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .login-page .option-btn {
+        flex: 1;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #1abc9c;
+        background-color: #ecfffb;
+        color: #1abc9c;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+        .login-page .option-btn:hover {
+            background-color: #1abc9c;
+            color: #fff;
+        }
+
+    /* ===== Validation Messages ===== */
+    .login-page .text-danger {
+        color: #e74c3c;
+        font-size: 13px;
+        display: block;
+        margin-bottom: 10px;
+        text-align: left;
+    }
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 400px) {
+    .login-page .login-container {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .login-page .option-buttons {
+        flex-direction: column;
+    }
+
+    .login-page .option-btn {
+        width: 100%;
+    }
+}

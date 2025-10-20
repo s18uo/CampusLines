@@ -1,0 +1,81 @@
+﻿/*body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f7f8fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 480px;
+    background: #fff;
+    margin: 40px auto;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #007BFF;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s;
+}
+
+    input:focus, select:focus, textarea:focus {
+        border-color: #007BFF;
+        outline: none;
+    }
+
+.button-group {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-save {
+    background-color: #007BFF;
+    color: white;
+    margin-left: 10px;
+}
+
+    .btn-save:hover {
+        background-color: #0056b3;
+    }
+
+.btn-cancel {
+    background-color: #6c757d;
+    color: white;
+}
+
+    .btn-cancel:hover {
+        background-color: #545b62;
+    }
+*/

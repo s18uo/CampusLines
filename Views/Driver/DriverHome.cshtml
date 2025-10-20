@@ -1,0 +1,34 @@
+﻿@model Driver
+@{
+    ViewData["Title"] = "DriverHome";
+    Layout = "_DriverLayout";
+}
+
+<main class="container">
+    <h2>Welcome, @Model.User?.UserName</h2>
+    <p style="text-align:center;">
+        Remaining Seats: <strong>@Model.RemainingSeats / @Model.MaxCapacity</strong>
+    </p>
+
+    <h3>Registered Students</h3>
+
+    @if (Model.Students != null && Model.Students.Any())
+    {
+        <div class="students-grid">
+            @foreach (var student in Model.Students)
+            {
+                <div class="student-card">
+                    <p><strong>Name:</strong> @student.Name</p>
+                    <p><strong>Email:</strong> @student.Email</p>
+                    <p><strong>Phone:</strong> @student.Phone</p>
+                    <p><strong>Area:</strong> @student.Area</p>
+                    <p><strong>Note:</strong> @student.Note</p>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <p style="text-align:center; color:gray;">No students subscribed yet.</p>
+    }
+</main>

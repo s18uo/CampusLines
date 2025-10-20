@@ -1,0 +1,32 @@
+﻿@model List<Driver>
+@{
+
+    ViewData["Title"] = "StudentHome";
+    Layout = "_StudentLayout";
+}
+<main class="container">
+  <h2>Available Routes</h2>
+
+  <div class="routes-grid">
+        @{
+            foreach(var g in Model)
+            {
+                 <div class="route-card">
+                 <p><strong>Area:</strong>@g.Area</p>
+                 <p><strong>Car Type:</strong> @g.CarType</p>
+                 <p><strong>Car Number:</strong> @g.CarNumber</p>
+                 <p><strong>Seats Available:</strong> @g.RemainingSeats</p>
+                 <button class="btn" onclick="viewDetails(@g.ID)">Show</button>
+                </div>
+            }
+        }
+  </div>
+
+</main>
+@section Scripts {
+    <script>
+        function viewDetails(routeId) {
+            window.location.href = '@Url.Action("StudentRoute", "Student")' + '?id=' + routeId;
+        }
+    </script>
+}

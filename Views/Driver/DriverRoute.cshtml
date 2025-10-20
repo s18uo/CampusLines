@@ -1,0 +1,21 @@
+﻿@model Driver
+@{
+    ViewData["Title"] = "DriverRoute";
+    Layout = "_DriverLayout";
+}
+
+<main class="container">
+    <h2>Driver Information</h2>
+
+    <div class="route-section">
+        <p><strong>Name:</strong> @Model.User?.UserName</p>
+        <p><strong>Email:</strong> @Model.User?.Email</p>
+        <p><strong>Phone:</strong> @Model.User?.PhoneNumber</p>
+        <p><strong>Car Type:</strong> @Model.CarType</p>
+        <p><strong>Car Number:</strong> @Model.CarNumber</p>
+        <p><strong>Max Capacity:</strong> @Model.MaxCapacity</p>
+        <p><strong>Remaining Seats:</strong> @Model.RemainingSeats</p>
+        <p><strong>Area:</strong> @Model.Area</p>
+        <p><strong>Note:</strong> @Model.Note</p>
+    </div>
+</main>

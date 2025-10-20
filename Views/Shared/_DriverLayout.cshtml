@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CampusLines</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/Home/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Home/Style.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CampusLines.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Home/Header.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Student/StudentRoute.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Student/AddEditDriver.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Driver/driver.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Home/Logout.css" asp-append-version="true" />
+
+
+
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-left">
+            <h2 class="logo">CampusLines</h2>
+        </div>
+
+        <div class="nav-right">
+            <a asp-controller="Driver" asp-action="DriverHome" class="nav-link">Home</a>
+            <a asp-controller="Driver" asp-action="DriverRoute" class="nav-link">Route</a>
+            <form asp-controller="Account" asp-action="Logout" method="post" style="display:inline;">
+                <button type="submit" class="logout-btn">Logout</button>
+            </form>
+
+        </div>
+    </header>
+
+
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/Home/site.js" asp-append-version="true"></script>
+    <script src="~/js/Student/StudentRoute.js" asp-append-version="true"></script>
+    <script src="~/js/Student/StudentHome.js" asp-append-version="true"></script>
+    <script src="~/js/Student/StudentProfile.js" asp-append-version="true"></script>
+
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

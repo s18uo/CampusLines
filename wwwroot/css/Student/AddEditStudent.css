@@ -1,0 +1,96 @@
+﻿.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.route-section {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+    .route-section h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+    .form-group label {
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #444;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #1abc9c;
+            box-shadow: 0 0 4px rgba(26, 188, 156, 0.3);
+            outline: none;
+        }
+
+textarea {
+    resize: none;
+}
+
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1abc9c;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-weight: 600;
+}
+
+    .btn:hover {
+        background-color: #16a085;
+    }
+
+    .btn.danger {
+        background-color: #e74c3c;
+    }
+
+        .btn.danger:hover {
+            background-color: #c0392b;
+        }
+
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 10px;
+        margin: 20px auto;
+    }
+
+    .route-section {
+        padding: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
